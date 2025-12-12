@@ -1,4 +1,4 @@
-//go:build windows || (linux && !tinygo) || darwin
+//go:build !tinygo && (windows || linux || darwin)
 
 package sysfs
 
